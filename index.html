@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Workflow Automator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .agent-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+    .dashboard-gradient {
+      background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    }
+  </style>
+</head>
+<body class="font-sans bg-gray-50">
+  <div class="min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-4">
+      <div class="container mx-auto px-4 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+          <img src="https://placehold.co/40x40" alt="AI Workflow Automator logo showing interconnected nodes representing business processes" class="h-10 w-10">
+          <h1 class="text-2xl font-bold text-blue-800">AI Workflow Automator</h1>
+        </div>
+        <nav>
+          <ul class="flex space-x-6">
+            <li><a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Dashboard</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-blue-800">Agents</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-blue-800">Workflows</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-blue-800">Analytics</a></li>
+          </ul>
+        </nav>
+        <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg">New Workflow</button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow dashboard-gradient">
+      <div class="container mx-auto px-4 py-8">
+        <!-- Stats Overview -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+          <div class="bg-white rounded-xl shadow p-6">
+            <h3 class="text-gray-500 text-sm font-medium">Automated Tasks</h3>
+            <p class="text-3xl font-bold text-blue-800">2,450</p>
+            <p class="text-green-600 text-sm">+12.5% from last month</p>
+          </div>
+          <div class="bg-white rounded-xl shadow p-6">
+            <h3 class="text-gray-500 text-sm font-medium">Active Agents</h3>
+            <p class="text-3xl font-bold text-blue-800">14</p>
+            <p class="text-green-600 text-sm">3 new this week</p>
+          </div>
+          <div class="bg-white rounded-xl shadow p-6">
+            <h3 class="text-gray-500 text-sm font-medium">Processed Data</h3>
+            <p class="text-3xl font-bold text-blue-800">8.9GB</p>
+            <p class="text-green-600 text-sm">64% increase</p>
+          </div>
+          <div class="bg-white rounded-xl shadow p-6">
+            <h3 class="text-gray-500 text-sm font-medium">Time Saved</h3>
+            <p class="text-3xl font-bold text-blue-800">427h</p>
+            <p class="text-green-600 text-sm">Equivalent to 53 workdays</p>
+          </div>
+        </div>
+
+        <!-- Agents Section -->
+        <section class="mb-12">
+          <div class="flex justify-between items-center mb-6">
+            <h2 class="text-2xl font-bold text-gray-800">AI Agent Workforce</h2>
+            <div class="flex space-x-3">
+              <button class="bg-gray-200 hover:bg-gray-300 px-4 py-2 rounded-lg">View All</button>
+              <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg">Create Agent</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Agent Card 1 -->
+            <div class="agent-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
+              <div class="p-6">
+                <div class="flex items-center mb-4">
+                  <img src="https://placehold.co/60x60" alt="Calendar icon with AI styling representing scheduling automation" class="h-12 w-12 mr-3">
+                  <div>
+                    <h3 class="font-bold text-lg">ScheduleMaster</h3>
+                    <span class="text-sm text-green-600 bg-green-100 px-2 py-1 rounded-full">Active</span>
+                  </div>
+                </div>
+                <p class="text-gray-600 mb-4">Automates meeting scheduling, calendar management and resource allocation across teams.</p>
+                <div class="flex justify-between items-center">
+                  <div>
+                    <p class="text-xs text-gray-500">Last run: 12 min ago</p>
+                    <p class="text-xs text-gray-500">Tasks completed: 184</p>
+                  </div>
+                  <button class="text-blue-600 hover:text-blue-800 text-sm font-medium">Configure</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Agent Card 2 -->
+            <div class="agent-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
+              <div class="p-6">
+                <div class="flex items-center mb-4">
+                  <img src="https://placehold.co/60x60" alt="CRM system icon with network connections representing customer relationship automation" class="h-12 w-12 mr-3">
+                  <div>
+                    <h3 class="font-bold text-lg">CRM Automator</h3>
+                    <span class="text-sm text-green-600 bg-green-100 px-2 py-1 rounded-full">Active</span>
+                  </div>
+                </div>
+                <p class="text-gray-600 mb-4">Handles lead follow-ups, customer segmentation and automated outreach campaigns.</p>
+                <div class="flex justify-between items-center">
+                  <div>
+                    <p class="text-xs text-gray-500">Last run: 7 min ago</p>
+                    <p class="text-xs text-gray-500">Tasks completed: 312</p>
+                  </div>
+                  <button class="text-blue-600 hover:text-blue-800 text-sm font-medium">Configure</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Agent Card 3 -->
+            <div class="agent-card bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
+              <div class="p-6">
+                <div class="flex items-center mb-4">
+                  <img src="https://placehold.co/60x60" alt="Data analytics dashboard icon representing report generation automation" class="h-12 w-12 mr-3">
+                  <div>
+                    <h3 class="font-bold text-lg">ReportGenius</h3>
+                    <span class="text-sm text-yellow-600 bg-yellow-100 px-2 py-1 rounded-full">Pending</span>
+                  </div>
+                </div>
+                <p class="text-gray-600 mb-4">Generates executive reports, data visualizations and performance insights automatically.</p>
+                <div class="flex justify-between items-center">
+                  <div>
+                    <p class="text-xs text-gray-500">Last run: 2 hrs ago</p>
+                    <p class="text-xs text-gray-500">Tasks completed: 87</p>
+                  </div>
+                  <button class="text-blue-600 hover:text-blue-800 text-sm font-medium">Configure</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Recent Activity -->
+        <section class="mb-12">
+          <h2 class="text-2xl font-bold text-gray-800 mb-6">Recent Automation Activity</h2>
+          <div class="bg-white rounded-xl shadow overflow-hidden">
+            <table class="min-w-full divide-y divide-gray-200">
+              <thead class="bg-gray-50">
+                <tr>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Workflow</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Agent</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Status</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Time</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Actions</th>
+                </tr>
+              </thead>
+              <tbody class="bg-white divide-y divide-gray-200">
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Q2 Sales Report</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">ReportGenius</td>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Completed</span>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">10:23 AM</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+                    <a href="#" class="text-blue-600 hover:text-blue-900">View</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Customer Follow-ups</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">CRM Automator</td>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Completed</span>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">9:47 AM</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+                    <a href="#" class="text-blue-600 hover:text-blue-900">View</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Team Meeting Scheduling</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">ScheduleMaster</td>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-yellow-100 text-yellow-800">Pending</span>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">9:12 AM</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+                    <a href="#" class="text-blue-600 hover:text-blue-900">View</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-4 md:mb-0">
+            <p class="text-gray-400">© 2023 AI Workflow Automator. All rights reserved.</p>
+          </div>
+          <div class="flex space-x-6">
+            <a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a>
+            <a href="#" class="text-gray-400 hover:text-white">Terms of Service</a>
+              <a href="#" class="text-gray-400 hover:text-white">Documentation</a>
+              <a href="#" class="text-gray-400 hover:text-white">Support</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // Sample JavaScript functionality for the dashboard
+      document.addEventListener('DOMContentLoaded', function() {
+        // Mobile menu toggle would go here
+        console.log('AI Workflow Automator dashboard loaded');
+        
+        // Could add agent status polling
+        // setInterval(() => {
+        //   fetchAgentStatus();
+        // }, 60000);
+        
+        // Animation for agent cards
+        const agentCards = document.querySelectorAll('.agent-card');
+        agentCards.forEach(card => {
+          card.addEventListener('mouseenter', () => {
+            card.style.transition = 'transform 0.3s ease, box-shadow 0.3s ease';
+          });
+        });
+      });
+      
+      // Example function for future API integration
+      function fetchAgentStatus() {
+        // Would fetch agent status from backend API
+        console.log('Fetching agent status...');
+        // fetch('/api/agents/status')
+        //   .then(response => response.json())
+        //   .then(data => updateDashboard(data));
+      }
+    </script>
+  </body>
+</html>
